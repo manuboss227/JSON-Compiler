@@ -1,0 +1,19 @@
+# Compiled executables
+jsonc_compiler
+*.o
+
+# Generated parser and lexer files
+frontend/lex.yy.c
+frontend/parser.tab.c
+frontend/parser.tab.h
+
+# Generated backend output
+backend/generated.c
+backend/generated
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor files
+.vscode/

@@ -1,0 +1,1 @@
+{"name": "Manu", "age": 22, "scores": [1, 2.5, -3e2], "active": true, "extra": null, "nested": {"a": [], "b": {}}}
